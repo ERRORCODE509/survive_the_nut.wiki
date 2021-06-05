@@ -2,6 +2,8 @@
 
 ### Raw data:
 
+---
+
 "id": "mon_nut_golem",
 
     "type": "MONSTER",
