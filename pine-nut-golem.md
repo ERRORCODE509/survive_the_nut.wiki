@@ -1,5 +1,9 @@
 ## A quick, sturdy, and aggressive golem made of mass amounts of pine nuts held together by an unknown force. What it was created by isn't clear, and you aren't sure if you want to know.
 
+Spawns rarely in forests, identical spawn weights to that of an iron golem.
+
+Drops around 70 pine nuts and 5 pinecones on quick butcher. Drops around 275 pine nuts, 10 pinecones, and 2 small mana crystals on full butcher.
+
 ### Raw data:
 
     "id": "mon_nut_golem",
