@@ -2,8 +2,6 @@
 
 Spawns rarely in forests, identical spawn weights to that of an iron golem.
 
-Drops around 70 pine nuts and 5 pinecones on quick butcher. Drops around 275 pine nuts, 10 pinecones, and 2 small mana crystals on full butcher.
-
 ### Raw data:
 
     "id": "mon_nut_golem",
