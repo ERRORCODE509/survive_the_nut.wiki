@@ -1,4 +1,4 @@
-Spawns rarely in forests, identical spawn weights to that of an iron golem.
+Spawns rarely in forests, identical spawn weights to that of an iron golem. Hostile on sight.
 
 ### Raw data:
 
