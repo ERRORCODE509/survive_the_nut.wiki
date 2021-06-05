@@ -1,5 +1,3 @@
-## A quick, sturdy, and aggressive golem made of mass amounts of pine nuts held together by an unknown force. What it was created by isn't clear, and you aren't sure if you want to know.
-
 Spawns rarely in forests, identical spawn weights to that of an iron golem.
 
 ### Raw data:
